@@ -25,8 +25,29 @@
 ### Solutions
 * Garder le serveur DNS mise à jour.
 * Empêcher les requête récursive.
-* Mettre un place un logiciel.
+* Mettre en place un logiciel anti-DDOS.
 
 ## Web
-* DOS attack: attaque qui inonde le serveur de query.
-* SQL injection: 
+
+### Risques
+* DOS attack: Attaque qui inonde le serveur de query.
+* Botnet: Forme de DDOS attaque
+* XSS: Exploite les failles pour injecter un script malveillant ou pour collecter des données sensibles des utilisateurs.
+
+### Solutions
+* Garder le serveur Web mise à jour.
+* Mettre en place HTTPS.
+* Mettre en place un logiciel anti-DDOS.
+* Utiliser des mots de passe utilisateur fort.
+
+## VoIP
+
+### Risques
+* Intrusion dans le PBX, qui peut modifier les extensions.
+* Tous les risques lié au VPS (DDOS, malware, ...)
+
+### Solutions
+* connection SSH avec le pbx.
+* Séparer les données et la voix
+* Utiliser des mots de passe fort
+* implémenter Fail2Ban
