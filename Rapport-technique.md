@@ -19,14 +19,14 @@ Je n'ai pas réussi à mettre en relation ma db et mes sites internets.
 
 ### Schéma réseau Woody Toys
 
-J'ai décidé de mettre nos serveurs dans une DMZ afin d’augmenter la sécurité du réseau en isolant bien les services que l’extérieur peut contacter (nos serveurs) par rapport au réseau interne composé des postes de travail des employés de Woody Toys.
+J'ai décidé de mettre les serveurs dans une DMZ afin d’augmenter la sécurité du réseau en isolant bien les services que l’extérieur peut contacter (les serveurs) par rapport au réseau interne composé des postes de travail des employés de Woody Toys.
 
 J'ai décidé d’isoler aussi la base de données dans un autre sous réseau qui augmente aussi la sécurité, ainsi si une personne malveillante arrive à infiltrer le réseau où se situe les serveurs, il y aura une barrière supplémentaire avant de pouvoir accéder aux données clients sauvegardées dans la base de données.
 
 En ce qui concerne le réseau interne j'ai décidé de découper les activités en trois Vlan:
 
-1. Vlan Direction(172.18.10.0/24): dans lequel nous retrouverons les terminaux de la direction et du secrétariat.
-2. Vlan Administration(172.18.20.0/24): nous avons ici regroupé les terminaux de la comptabilité et des commerciaux.
-3. Vlan Atelier(172.18.30.0/24): dans lequel nous aurons les postes de travail du hangar et de l’atelier de production.
-Pour ce qui est de nos serveurs nous avons décider de les mettre dans le réseau 172.19.0.0/16 et notre base de données dans un sous réseaux en 172.19.10.0/24.
+1. Vlan Direction(172.18.10.0/24): regroupant les terminaux de la direction et du secrétariat.
+2. Vlan Administration(172.18.20.0/24): composé des terminaux de la comptabilité et des commerciaux.
+3. Vlan Atelier(172.18.30.0/24): dans lequel se trouvera les postes de travail du hangar et de l’atelier.
+Pour ce qui est des serveurs j'ai décidé de les mettre dans le réseau 172.19.0.0/16 et la base de données dans un sous réseaux en 172.19.10.0/24.
 
