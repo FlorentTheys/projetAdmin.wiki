@@ -20,5 +20,11 @@ Si des modifications sont à effectuer il faut arrêter le service:
 Vous pourrez alors modifier les fichiers de configuration décrit si dessus et relancer le service avec:
 `sudo service bind9 start`
 
+## Procédure de validation
 
+La vérification se fait via la commande DIG:
+`dig -t SOA theys.ephec-ti.be`
+`dig -t NS theys.ephec-ti.be`
+`dig SRV _sip. _tcp.theys.ephec-ti.be`
+`dig SRV _sip. _udp.theys.ephec-ti.be`
 
