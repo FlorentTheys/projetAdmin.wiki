@@ -45,3 +45,10 @@ Je n'ai pas réussi à trouver comment faire une configuration pour que seulemen
 
 ## Monitoring
 
+Il peut être intéressant de faire du monitoring sur les différents services. En effet, le monitoring permet de surveiller que:
+* Le service n'est pas attaquer.
+* Les performances soient bonnes.
+* Le service soit toujours en activité.
+* La charge de travaille soit pas trop importante pour le serveur.
+
+L'utilisation d'un logiciel de surveillance, tel que Nagios ou Zabbix par exemple, peut donc apporter une plus-value à toutes infrastructures informatiques.
