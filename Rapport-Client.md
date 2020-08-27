@@ -21,11 +21,27 @@ powerDNS ou ns1
 
 ### Web
 
-Pour ce qui est des serveurs web je conseille d'utiliser un serveur NGINX, open source (donc gratuit). Il offre, de plus, de meilleurs performances que son concurrent directe qu'est Apache.
+Pour ce qui est des serveurs web je conseille d'utiliser un serveur NGINX, open source (donc gratuit). Il offre de meilleurs performances que son concurrent directe qu'est Apache.
 
 ### VoIP
 
 Sans trop d'hésitation je conseille d'utiliser asterisk qui est le leader des PBX gratuit, il permet d'avoir une large gamme de fonctionnalité et est le fondateur des PBX open source ce qui le rend plus complet que ses concurrents comme FreePBX ou SIP Foundry.
  
+### Besoins de maintenance
+
+Je conseille de mettre en place un système de monitoring des services. Il existe de nombreux logiciel comme Nagios, Cacti ou Nagios. Un monitoring permettra de prévenir tout problème et de surveiller le bon fonctionnement des services qui auront été mis en place.
+
+### Rapport de déploiement
+
+### DNS
+Le DNS est intégralement fonctionnelle et peut être utilisé par l'entreprise.
+
+### Web
+Les accès vers les sites sont mis en place, cependant le lien n'a pas pu être effectué avec la base de données.
+
+### VoIP
+Le réseau interne est correctement configuré, il manque toutefois le point d'accès contact qui permet d'être "proprement" appelé de l'extérieur.
+
+
 
 
