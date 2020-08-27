@@ -41,6 +41,7 @@ La vérification se fait via la commande DIG:
 ## Troubleshooting
 
 La commande `DIG`
-`netstat -nltpu` pour voir si le status des ports.
+
+`netstat -nltpu` pour voir le statut des ports.
 
 
