@@ -11,6 +11,21 @@ WoodyToys me demande donc de mettre en place:
 * Un service web permettant d'avoir un site vitrine donnant une grande visibilité sur les produits vendus par la société. Il est également demandé de pouvoir héberger un site b2b permettant la revente des jouets créés par WoodyToys.
 L'entreprise devra aussi avoir un site intranet accessible seulement pour les employés de WoodyToys.
 * Un service de téléphonie IP permettant à l'entreprise d'être contacter de l'extérieur. De plus, les employés auront eux aussi des postes permettant d'avoir une communication interne gratuite via leurs téléphones IP.
+
+## Solutions techniques
+
+### DNS
+
+Je recommande d'utiliser bind9, car il s'agit du leader en matière de service DNS depuis de nombreuses années. Il est gratuit et offre une plus grande stabilité que leurs concurrents comme
+powerDNS ou ns1
+
+### Web
+
+Pour ce qui est des serveurs web je conseille d'utiliser un serveur NGINX, open source (donc gratuit). Il offre, de plus, de meilleurs performances que son concurrent directe qu'est Apache.
+
+### VoIP
+
+Sans trop d'hésitation je conseille d'utiliser asterisk qui est le leader des PBX gratuit, il permet d'avoir une large gamme de fonctionnalité et est le fondateur des PBX open source ce qui le rend plus complet que ses concurrents comme FreePBX ou SIP Foundry.
  
 
 
