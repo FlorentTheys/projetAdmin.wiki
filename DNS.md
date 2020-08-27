@@ -1,9 +1,11 @@
 ## Installation
 
 Sur le VPS utilisé la commande:
+
 `sudo apt-get -y bind9`
 modifier ensuite la configuration des fichiers par défaut qui se trouve dans `/etc/bind/` par ceux présent sur le git.
 Démarrer le service avec la commande:
+
 `sudo service bind9 start`
 
 ## Configuration
@@ -15,16 +17,22 @@ Ensuite le fichier de zone externe se trouve dans le directory externals. Il per
 ## Maintenir
 
 Si des modifications sont à effectuer il faut arrêter le service:
+
 `sudo service bind9 stop`
 
 Vous pourrez alors modifier les fichiers de configuration décrit si dessus et relancer le service avec:
+
 `sudo service bind9 start`
 
 ## Procédure de validation
 
 La vérification se fait via la commande DIG:
+
 `dig -t SOA theys.ephec-ti.be`
+
 `dig -t NS theys.ephec-ti.be`
+
 `dig SRV _sip. _tcp.theys.ephec-ti.be`
+
 `dig SRV _sip. _udp.theys.ephec-ti.be`
 
