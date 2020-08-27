@@ -3,7 +3,8 @@
 Sur le VPS utilisé la commande:
 
 `sudo apt-get -y bind9`
-modifier ensuite la configuration des fichiers par défaut qui se trouve dans `/etc/bind/` par ceux présent sur le git.
+
+Modifier ensuite la configuration des fichiers par défaut qui se trouve dans `/etc/bind/` par ceux présent sur le git.
 Démarrer le service avec la commande:
 
 `sudo service bind9 start`
@@ -35,4 +36,11 @@ La vérification se fait via la commande DIG:
 `dig SRV _sip. _tcp.theys.ephec-ti.be`
 
 `dig SRV _sip. _udp.theys.ephec-ti.be`
+
+
+## Troubleshooting
+
+La commande `DIG`
+`netstat -nltpu` pour voir si le status des ports.
+
 
