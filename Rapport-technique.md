@@ -52,3 +52,7 @@ Il peut être intéressant de faire du monitoring sur les différents services. 
 * La charge de travaille soit pas trop importante pour le serveur.
 
 L'utilisation d'un logiciel de surveillance, tel que Nagios ou Zabbix par exemple, peut donc apporter une plus-value à toutes infrastructures informatiques.
+
+## Bilan
+
+Dans l'ensemble les services sont fonctionnelles mais pourraient largement être améliorer. Le dns fonctionne bien mais sans être dans un container docker. Le web n'arrive pas à joindre la DB et n'est pas en https mais les sites publiques sont joignable de partout et l'intranet seulement en local. Le VoIP fonctionne globalement bien mais peut être améliorer.
