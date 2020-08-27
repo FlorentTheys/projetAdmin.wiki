@@ -13,11 +13,15 @@ Malheureusement mon image docker ne fonctionne pas pour le dns, il est donc dire
 
 ### Web
 
-Notre services web est en état de fonctionnement en utilisant un container docker.
+Le service web est en état de fonctionnement en utilisant un container docker.
 Les sites "www" et "b2b" sont accessibles depuis n'importe où, l'intranet quant à lui n'est accessible que pour les utilisateurs souhaités.
 Je n'ai pas réussi à mettre en relation ma db et mes sites internets.
 
-### Schéma réseau Woody Toys
+### VoIP
+
+Le VoIP est globalement fonctionnel, chaque poste interne respecte les règles qui ont été imposées. Le service n'est cependant pas installé sur un docker mais est directement lancé à partir du serveur.
+
+## Schémas réseau Woody Toys
 
 J'ai décidé de mettre les serveurs dans une DMZ afin d’augmenter la sécurité du réseau en isolant bien les services que l’extérieur peut contacter (les serveurs) par rapport au réseau interne composé des postes de travail des employés de Woody Toys.
 
@@ -29,4 +33,15 @@ En ce qui concerne le réseau interne j'ai décidé de découper les activités 
 2. Vlan Administration(172.18.20.0/24): composé des terminaux de la comptabilité et des commerciaux.
 3. Vlan Atelier(172.18.30.0/24): dans lequel se trouvera les postes de travail du hangar et de l’atelier.
 Pour ce qui est des serveurs j'ai décidé de les mettre dans le réseau 172.19.0.0/16 et la base de données dans un sous réseaux en 172.19.10.0/24.
+
+Pour ce qui est du schéma prototype, étant en travail individuel tous les services se retrouvent donc sur un seul VPS. Les services seront protégés grâce au service fail2ban.
+
+## Difficultés rencontrées
+
+### Docker
+J'ai eu beaucoup de difficultés avec docker. Je ne comprends toujours pas pourquoi mon dns ne fonctionne pas avec mon fichier docker. Mon docker pour le web fonctionne mais je n'arrive pas à installer en plus certbot dessus pour pouvoir mettre en place le HTTPS. De ces deux mauvaises expérience de docker j'ai préféré tout de suite faire le VoIP sur le VPS pour pouvoir me concentrer d'avantage sur sa bonne configuration.
+### VoIP
+Je n'ai pas réussi à trouver comment faire une configuration pour que seulement certain poste puisse joindre l'extérieur.
+
+## Monitoring
 
